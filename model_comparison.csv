@@ -1,0 +1,4 @@
+Model,CV F1 (train),Accuracy,Precision,Recall,F1-score,ROC-AUC
+Logistic Regression,0.416,0.524,0.415,0.531,0.466,0.547
+Decision Tree,0.35,0.627,0.552,0.227,0.321,0.588
+Random Forest,0.54,0.649,0.569,0.418,0.482,0.66
